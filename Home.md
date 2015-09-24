@@ -1,7 +1,7 @@
 
 ### Welcome
 
-Since you are here, you are probably interested in configuring and customizing the gamemode. Browse the following pages to find out what and how you can do those things.
+Since you are here, you are probably interested in configuring and customizing the gamemode. Browse the following pages to find out what you can do and how to accomplish it.
 
 ###Table of Contents:##
 
