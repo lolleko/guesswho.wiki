@@ -7,6 +7,7 @@ However you can also grab the gamemode from here if you download the zip and unp
 `<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/gamemodes/`
 
 this will enable you to edit the configuration file in case you want to host a listen server.
+You also need to move the files from `content/maps/` to `garrysmod/maps/` to ensure the navmeshs are included.
 
 ### Server:
 
