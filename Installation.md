@@ -1,6 +1,6 @@
 ### Client
 
-If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235).
+If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235).
 
 However you can also grab the gamemode from here if you download the zip and unpack it in, this will enable you to edit the configuration file in case you want to host a listen server.
 
