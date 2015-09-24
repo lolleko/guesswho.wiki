@@ -8,4 +8,4 @@ However you can also grab the gamemode from here if you download the zip and unp
 
 ### Server:
 
-If you want to host a server for guess who i higly recommedn that you either grab the gamemode from here as explained above or extract the `.gma` in your addons folder.
+If you want to host a server for guess who i higly recommend that you either grab the gamemode from here as explained above or extract the `.gma` in your addons folder.
