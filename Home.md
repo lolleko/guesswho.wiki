@@ -7,9 +7,9 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **[1.Installation](https://github.com/lolleko/guesswho/wiki/installation)**
 
-2.Serverside console commands and settings
+2.Serverside settings
 
-3.Clientside console commands and settings
+3.Clientside console commands
 
 4.Customization
 
