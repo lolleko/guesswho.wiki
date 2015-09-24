@@ -1,0 +1,9 @@
+If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235).
+
+However you can also grab the gamemode from here if you download the zip and unpack it in, this will enable you to edit the configuration file in case you want to host a listen server.
+
+`<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/gamemodes/`
+
+Server:
+
+If you want to host a server for guess who i higly recommedn that you either grab the gamemode from here as explained above or extract the `.gma` in your addons folder.
