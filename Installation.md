@@ -10,4 +10,4 @@ this will enable you to edit the configuration file in case you want to host a l
 
 ### Server:
 
-If you want to host a server for guess who i higly recommend that you either grab the gamemode from here as explained above or extract the `.gma` in your addons folder.
+If you want to host a server for guess who i higly recommend that you either grab the gamemode from here as explained above, otherwise you wont be able to configurate the gamemode (extracting the .gma into addons will NOT WORK!).
