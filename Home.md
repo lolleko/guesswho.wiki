@@ -5,7 +5,7 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **Table of Contents:**
 
-1.[How to install/play](https://github.com/lolleko/guesswho/wiki/How-to-install-play)
+[1.How to install/play](https://github.com/lolleko/guesswho/wiki/How-to-install-play)
 
 2.Serverside console commands and settings
 
