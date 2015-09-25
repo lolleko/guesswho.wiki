@@ -1,7 +1,7 @@
-1.**[Home](https://github.com/lolleko/guesswho/wiki)**
+### [Home](https://github.com/lolleko/guesswho/wiki)
 
-2.**[Installation Guide](https://github.com/lolleko/guesswho/wiki/installation)**
+1.**[Installation Guide](https://github.com/lolleko/guesswho/wiki/installation)**
 
-3.**[Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
+2.**[Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
 
 [List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
