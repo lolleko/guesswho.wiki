@@ -62,6 +62,41 @@ The damage a hunter receives if he hits an NPC and not a player.
 
 default	10
 
+
+**gw_taunt_voice_enabled**
+
+Sets if voice taunts are enabled.
+
+default 1
+
+
+**gw_taunt_voice_seeker_enabled**
+
+Sets if voice taunts for seekers are enabled.
+
+default	0
+
+
+**gw_taunt_voice_cooldown**
+
+Sets how long the cooldown on voice taunts should be (prevents spaming).
+
+default 10
+
+
+**gw_taunt_body_enabled**
+
+Sets if body taunts are enabled.
+
+default	1
+
+
+**gw_taunt_body_cooldown**
+
+Sets how long the cooldown on body taunts should be (prevents spaming).
+
+default 0
+
 ### Convars Clientside
 
 **gw_hud_showhead**
