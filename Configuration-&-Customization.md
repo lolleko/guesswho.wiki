@@ -12,12 +12,9 @@ After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.
 If you want to you can also disable default models by adding `--` at the beginning of the line or by deleting the path of the model you want to remove completely.
 
 `…
-“models/Human03m/group6.mdl”,
-
---You can add your custom models here
-
+"models/Humans/Group02/female_03.mdl",
+--You can add your custom models here:
 “path/to/your/model1.mdl”,
-
 “models/example/examplemodel2.mdl”,`
 
 
