@@ -13,4 +13,4 @@ Since you are here, you are probably interested in configuring and customizing t
 
 ###Additional information
 
-* [List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
+*[List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
