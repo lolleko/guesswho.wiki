@@ -6,12 +6,10 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 In order to run a server and customize models taunts etc. You will need to download the source. Follow the steps below:
 
 * Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github
-* Extract it to your add ons folder e.g:
-
+* Extract it to your addons folder e.g:
 `<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/addons/`
 
-* For some reason the navmeshes will not be mounted if not in Haddon format so you will need to copy them to your maps directory
-
+* For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
 
 * The configuration file is located in `addons/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
