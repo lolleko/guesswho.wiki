@@ -1,6 +1,6 @@
 ### Client
 
-If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ignite server browser.
+If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ingame server browser.
 
 ### Server:
 In order to run a server and customize models taunts etc. You will need to download the source. Follow the steps below:
