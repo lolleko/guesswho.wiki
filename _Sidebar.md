@@ -4,4 +4,4 @@
 
 3.**[Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
 
-[List of Cvars and Settings](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
+[List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
