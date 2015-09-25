@@ -7,10 +7,10 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **[1.Installation](https://github.com/lolleko/guesswho/wiki/installation)**
 
-2.Serverside settings
+2.Configuration & Customization
 
-3.Clientside console commands
+3.Credits
 
-4.Customization
+###Additional information
 
-5.Credits
+* List of Convars and commands
