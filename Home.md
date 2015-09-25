@@ -7,7 +7,7 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **[1.Installation](https://github.com/lolleko/guesswho/wiki/installation)**
 
-2.Configuration & Customization
+**[2.Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
 
 3.Credits
 
