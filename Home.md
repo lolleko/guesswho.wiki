@@ -9,7 +9,7 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **[2. Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
 
-3. Credits
+**[3. Credits](https://github.com/lolleko/guesswho/)**
 
 ###Additional information
 
