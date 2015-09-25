@@ -7,3 +7,5 @@
 3.**[Credits](https://github.com/lolleko/guesswho/wiki/Credits)**
 
 [List of Convars](https://github.com/lolleko/guesswho/wiki/Convars)
+
+[List of Commands](https://github.com/lolleko/guesswho/wiki/Commands)
