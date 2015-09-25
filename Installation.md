@@ -14,4 +14,4 @@ In order to run a server and customize models taunts etc. You will need to downl
 
 * The configuration file is located in `addons/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
 
-Continue reading in 
+Continue reading [Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)
