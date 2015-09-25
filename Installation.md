@@ -7,7 +7,7 @@ In order to run a server and customize models taunts etc. You will need to downl
 
 * Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github
 * Extract it to your addons folder e.g:
-`<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/addons/`
+`<SteamDirectory>/SteamApps/common/GarrysMod/garrysmod/addons/`
 
 * For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
