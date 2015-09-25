@@ -13,8 +13,11 @@ If you want to you can also disable default models by adding `--` at the beginni
 
 `…
 “models/Human03m/group6.mdl”,
+
 --You can add your custom models here
+
 “path/to/your/model1.mdl”,
+
 “models/example/examplemodel2.mdl”,`
 
 
