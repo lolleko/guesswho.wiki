@@ -5,12 +5,12 @@ Since you are here, you are probably interested in configuring and customizing t
 
 ###Table of Contents:##
 
-**[1.Installation](https://github.com/lolleko/guesswho/wiki/installation)**
+**[1. Installation](https://github.com/lolleko/guesswho/wiki/installation)**
 
-**[2.Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
+**[2. Configuration & Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)**
 
-3.Credits
+3. Credits
 
 ###Additional information
 
-*[List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
+* [List of Convars and Commands](https://github.com/lolleko/guesswho/wiki/Convars-&-Commands)
