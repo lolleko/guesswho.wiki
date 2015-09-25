@@ -11,11 +11,15 @@ The path should look somewhat like this: `models/example/custommodel.mdl`
 After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.lua` open the file with your favourite text editor and search for the list/table `GM.Models`. Append your model path to that list, wrap it in quotation marks and separate multiple entries with a comma.
 If you want to you can also disable default models by adding `--` at the beginning of the line or by deleting the path of the model you want to remove completely.
 
-`…
-"models/Humans/Group02/female_03.mdl",
---You can add your custom models here:
-“path/to/your/model1.mdl”,
-“models/example/examplemodel2.mdl”,`
+>…
+
+>"models/Humans/Group02/female_03.mdl",
+
+>--You can add your custom models here:
+
+>“path/to/your/model1.mdl”,
+
+>“models/example/examplemodel2.mdl”,
 
 
 Load up the gamemode and see if your model is spawning or open the F1 Menu go to taunts select your model from the dropdown and check if it’s displaying correctly. 
