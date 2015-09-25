@@ -1,14 +1,19 @@
 ### Client
 
-If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235).
-
-However you can also grab the gamemode from here if you download the zip and unpack it in:
-
-`<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/gamemodes/`
-
-this will enable you to edit the configuration file in case you want to host a listen server.
-You also need to move the files from `content/maps/` to `garrysmod/maps/` to ensure the navmeshs are included.
+If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ignite server browser.
 
 ### Server:
+In order to run a server and customize models taunts etc. You will need to download the source. Follow the steps below:
 
-If you want to host a server for guess who i higly recommend that you either grab the gamemode from here as explained above, otherwise you wont be able to configurate the gamemode (extracting the .gma into addons will NOT WORK!).
+* Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github
+* Extract it to your add ons folder e.g:
+
+`<Steam Directory>/SteamApps/common/GarrysMod/garrysmod/addons/`
+
+* For some reason the navmeshes will not be mounted if not in Haddon format so you will need to copy them to your maps directory
+
+`addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
+
+* The configuration file is located in `addons/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
+
+Continue reading in 
