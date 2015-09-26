@@ -2,8 +2,13 @@
 
 If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ingame server browser.
 
-### Server:
-In order to run a server and customize models taunts etc. You will need to download the source. Follow the steps below:
+### Listen Server
+
+If you want just a small server to play with some friends just subscribe to the gamemode and start up a Multiplayer game via the main menu.
+
+### Dedicated Server
+
+In order to run a dedicated server and customize models taunts etc. You will need to download the source. Follow the steps below:
 
 * Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github (You can also extract the .gma in your addons folder and delete it afterwards if you prefer the workshop)
 * Extract it to your addons folder e.g:
