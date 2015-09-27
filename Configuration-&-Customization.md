@@ -44,4 +44,4 @@ To add custom body taunts/sequences you can append the sequence name to the list
 
 If you don’t know what a sequence is or how to find new ones you better leave this list untouched.
 
-Continue reading Credits
+Continue reading [Credits](https://github.com/lolleko/guesswho/wiki/Credits)
