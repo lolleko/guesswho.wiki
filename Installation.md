@@ -17,6 +17,6 @@ In order to run a dedicated server and customize models taunts etc. You will nee
 * For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
 
-* The configuration file is located in `addons/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
+* The configuration file is located in `addons/guesswho/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
 
 Continue reading [Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)
