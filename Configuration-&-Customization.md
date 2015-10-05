@@ -28,7 +28,7 @@ If you want to you can also disable default models by adding `--` at the beginni
 
 Load up the gamemode and see if your model is spawning.
 
-### Custom Team Colors
+## Custom Team Colors
 
 You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor` & `GM.TeamHidingColor`. This will affect various elements of the HUD and the scoreboard.
 
