@@ -1,11 +1,11 @@
 ### Custom Models
 
 You can add custom NPC-/Playermodels to the gamemode.
-It is important that you only use NPC models not regular playermodels they will **NOT** work!
+It is important that you only use regular playermodels NPC models will **NOT** work!
 
-You can find more NPC models on the Steam Workshop for Garry’s Mod. Although often playermodels include a NPC model (often labeled as playermodel/npc) you first should make sure that one exists by going into singleplayer and opening the NPC tab in the spawn menu.
+You can find more player models models on the Steam Workshop for Garry’s Mod.
 
-In order to add the new model to the gamemode you will have to find out it’s path. I usually do that by spawning the NPC from the addon and then use the ´listmodels´ command in the console to print all active models. Since you just recently spawned it it should be somewhere at the bottom of that list.
+In order to add the new model to the gamemode you will have to find out it’s path. I usually do that by selecting the playermodel from the addon and then use the ´listmodels´ command in the console to print all active models. Since you just recently used it, it should be somewhere at the bottom of that list.
 
 The path should look somewhat like this: `models/example/custommodel.mdl`
 
@@ -15,17 +15,18 @@ If you want to you can also disable default models by adding `--` at the beginni
 
 >…
 
->"models/Humans/Group02/female_03.mdl",
+>--Citiziens
 
->--You can add your custom models here:
+>"models/player/Group01/Male_08.mdl",
+
+>"models/player/Group01/Female_03.mdl",
 
 >“path/to/your/model1.mdl”,
 
 >“models/example/examplemodel2.mdl”,
 
 
-Load up the gamemode and see if your model is spawning or open the F1 Menu, go to taunts select your model from the dropdown and check if it’s displaying correctly. 
-
+Load up the gamemode and see if your model is spawning.
 
 ### Custom Team Colors
 
@@ -33,15 +34,15 @@ You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor`
 
 `GM.TeamHidingColor = Color( red, green, blue )`
 
+## Custom NPC and palyer colors
+
+You can edit the colors that are used for the NPC and player clothing by changing the list `GM.WalkerColors`. You can remove add or edit the colors.
+
 
 ### Custom Taunts
 
 To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
 
 **NOTE:** this file currently needs to be in the mp3 format I will add wav support at some point.
-
-To add custom body taunts/sequences you can append the sequence name to the list `GM.ValidSequences` make sure the sequence is supported by at least a model.
-
-If you don’t know what a sequence is or how to find new ones you better leave this list untouched.
 
 Continue reading [Credits](https://github.com/lolleko/guesswho/wiki/Credits)
