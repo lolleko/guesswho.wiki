@@ -1,7 +1,7 @@
 ### Custom Models
 
 You can add custom NPC-/Playermodels to the gamemode.
-It is important that you only use regular playermodels NPC models will **NOT** work!
+It is important that you only use regular playermodels, NPC models will **NOT** work!
 
 You can find more player models models on the Steam Workshop for Garry’s Mod.
 
