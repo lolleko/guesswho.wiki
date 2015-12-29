@@ -91,11 +91,17 @@ Sets if body taunts are enabled.
 default	1
 
 
-**gw_taunt_body_cooldown**
+**gw_walkerperplayer**
 
-Sets how long the cooldown on body taunts should be (prevents spaming).
+The amount of NPCs to add for each player on the server.
 
-default 0
+default 1
+
+
+**gw_abilities_enabled**
+Should hiding have abilities or not.
+default 1
+
 
 ### Convars Clientside
 
