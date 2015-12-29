@@ -99,7 +99,9 @@ default 1
 
 
 **gw_abilities_enabled**
+
 Should hiding have abilities or not.
+
 default 1
 
 
