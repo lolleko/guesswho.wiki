@@ -105,6 +105,13 @@ Should hiding have abilities or not.
 default 1
 
 
+**gw_disguise_seeker**
+
+Wether seekers should have NPC models or not.
+
+default 0
+
+
 ### Convars Clientside
 
 **gw_hud_showhead**
