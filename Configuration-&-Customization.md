@@ -14,7 +14,7 @@ After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.
 If you want to you can also disable default models by adding `--` at the beginning of the line or by deleting the path of the model you want to remove completely.
 
 ```Lua
-lua models = {
+GM.Models = {
     ...
     --Citiziens
     "models/player/Group01/Male_08.mdl",
