@@ -19,7 +19,7 @@ GM.Models = {
     --Citiziens
     "models/player/Group01/Male_08.mdl",
     "models/player/Group01/Female_03.mdl",
-    --You can dd your models to the table
+    --You can add your models to the table
     "path/to/your/model1.mdl",
     "models/example/examplemodel2.mdl",
     ...
