@@ -1,11 +1,22 @@
 ## Shared:
 
-* GWPreGame
-* GWCreating
-* GWHide
-* GWSeek
-* GWPostRound
+GWPreGame
+called when the pregame phase starts ( after post round ) 
+
+GWCreating
+called when the npc creation phase begins ( after pre game )
+
+GWHide
+called when the hiding phase begins ( after creation )
+
+GWSeek
+called when the seeking phase begins ( after hiding phase )
+
+GWPostRound
+called when the post round phase begins ( after seeking phase )
 
 ## Server:
 
-* OnRoundEnd( caught ) caught = true hiders found ( seekers win ); caught = false hiders not found ( hiders win )
+OnRoundEnd( caught )
+called immediately after a round ends.
+caught = true hiders found ( seekers win ); caught = false hiders not found ( hiders win )
