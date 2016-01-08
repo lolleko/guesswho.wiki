@@ -7,7 +7,7 @@ You can find more player models on the Steam Workshop for Garry’s Mod.
 
 In order to add the new model to the gamemode you will have to find out it’s path. I usually do that by selecting the playermodel from the addon and then use the ´listmodels´ command in the console to print all active models. Since you just recently used it, it should be somewhere at the bottom of that list.
 
-The path should look somewhat like this: `models/example/custommodel.mdl`
+The path should look somewhat like this: `models/player/example/custommodel.mdl`
 
 After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.lua` Then open the file with your favourite text editor and search for the list/table `GM.Models`. Append your model path to that list, wrap it in quotation marks and separate multiple entries with a comma.
 
