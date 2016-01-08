@@ -21,7 +21,7 @@ GM.Models = {
     "models/player/Group01/Female_03.mdl",
     --You can add your models to the table
     "path/to/your/model1.mdl",
-    "models/example/examplemodel2.mdl",
+    "models/player/example/examplemodel2.mdl",
     ...
 }
 ```
