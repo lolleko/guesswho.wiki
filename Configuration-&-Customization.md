@@ -3,7 +3,7 @@
 You can add custom NPC-/Playermodels to the gamemode.
 It is important that you only use regular playermodels, NPC models will **NOT** work!
 
-You can find more player models models on the Steam Workshop for Garry’s Mod.
+You can find more player models on the Steam Workshop for Garry’s Mod.
 
 In order to add the new model to the gamemode you will have to find out it’s path. I usually do that by selecting the playermodel from the addon and then use the ´listmodels´ command in the console to print all active models. Since you just recently used it, it should be somewhere at the bottom of that list.
 
