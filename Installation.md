@@ -1,4 +1,4 @@
-**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of good or disable all add ons that might modify player animations.
+**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of gmod or disable all add ons that might modify player animations.
 
 ### Client
 
