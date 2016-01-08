@@ -1,3 +1,5 @@
+**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of good or disable all add ons that might modify player animations.
+
 ### Client
 
 If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ingame server browser.
