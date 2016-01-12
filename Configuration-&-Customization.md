@@ -43,7 +43,6 @@ You can edit the colors that are used for the NPC and player clothing by changin
 ### Custom Taunts
 
 To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
-
-**NOTE:** this file currently needs to be in the mp3 format I will add wav support at some point.
+The sound file currently needs to be in the mp3 format and should be lowercase only and without any spaces.
 
 Continue reading [Credits](https://github.com/lolleko/guesswho/wiki/Credits)
