@@ -15,3 +15,4 @@ Since you are here, you are probably interested in configuring and customizing t
 
 * [List of Convars](https://github.com/lolleko/guesswho/wiki/Convars)
 * [List of Commands](https://github.com/lolleko/guesswho/wiki/Commands)
+* [List of Hooks](https://github.com/lolleko/guesswho/wiki/Hooks)
