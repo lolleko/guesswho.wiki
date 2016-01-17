@@ -1,10 +1,10 @@
-**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of gmod or disable all add ons that might modify player animations.
+**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of Garry's Mod or disable all add-ons that might modify the player animations.
 
 ### Client
 
-If you are just interested in playing the gamemode, I suggest you subscribe to the addon on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the ingame server browser.
+If you are just interested in playing the gamemode, I suggest you subscribe to the add-on on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the in-game server browser.
 
-### Listen Server
+### Listed Server
 
 If you want just a small server to play with some friends just subscribe to the gamemode and start up a Multiplayer game via the main menu.
 
