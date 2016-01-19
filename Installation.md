@@ -4,7 +4,7 @@
 
 If you are just interested in playing the gamemode, I suggest you subscribe to the add-on on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the in-game server browser.
 
-### Listed Server
+### Listen Server
 
 If you want just a small server to play with some friends just subscribe to the gamemode and start up a Multiplayer game via the main menu.
 
