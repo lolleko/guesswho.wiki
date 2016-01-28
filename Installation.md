@@ -12,7 +12,7 @@ If you want just a small server to play with some friends just subscribe to the 
 
 In order to run a dedicated server and customize models taunts etc. You will need to download the source. Follow these steps below:
 
-* Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github (You can also extract the .gma in your addons folder and delete it afterwards if you prefer the workshop)
+* Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github. You can also extract the .gma in your addons folder and delete it afterwards if you prefer the workshop. But make sure that if you have downloaded the gamemode from here or extracted the .gma that you delete the .gma file! Do not keep both .gma and the downloaded/extracted folder.
 
 * Extract it to your addons folder e.g:
 `<SteamDirectory>/SteamApps/common/GarrysMod/garrysmod/addons/`
