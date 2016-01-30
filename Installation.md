@@ -10,14 +10,12 @@ In order to run a server and customize models taunts etc. You will need to downl
 
 * Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github and unpack it. You can also extract the .gma if you prefer the workshop.
 
-* Move the unpacked/extracted folder to your addons directory e.g:
-
+* Move the unpacked/extracted folder to your addons directory e.g:<br>
 `<ServerDirectory or SteamDirectory>/GarrysMod/garrysmod/addons/`
 
 * Delete the .gma! Do not keep gma AND the extracted folder.
 
-* For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
-
+* For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory<br>
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
 
 * The configuration file is located in `addons/guesswho/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
