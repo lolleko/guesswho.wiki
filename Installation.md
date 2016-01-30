@@ -8,10 +8,12 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 
 In order to run a server and customize models taunts etc. You will need to download the source. Follow these steps below:
 
-* Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github. You can also extract the .gma in your addons folder and delete it afterwards if you prefer the workshop. But make sure that if you have downloaded the gamemode from here or extracted the .gma that you delete the .gma file! Do not keep both .gma and the downloaded/extracted folder.
+* Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github. You can also extract the .gma in your addons folder and delete it afterwards if you prefer the workshop.
 
-* Extract it to your addons folder e.g:
+* Extract/move it to your addons folder e.g:
 `<ServerDirectory or SteamDirectory>/GarrysMod/garrysmod/addons/`
+
+* Delete the .gma! Do not keep both and the extracted folder.
 
 * For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
