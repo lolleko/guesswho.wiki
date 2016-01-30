@@ -4,6 +4,8 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 
 ### Listen Server & Dedicated Server
 
+If you just want a server without any configuration just start a server via the Main Menu!
+
 In order to run a server and customize models taunts etc. You will need to download the source. Follow these steps below:
 
 * Grab the [.zip](https://github.com/lolleko/guesswho/archive/master.zip) here from Github and unpack it. You can also extract the .gma if you prefer the workshop.
