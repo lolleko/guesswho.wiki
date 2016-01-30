@@ -23,7 +23,7 @@ default	8
 
 **gw_basewalkeramount**
 
-The minimum of NPCs spawned.
+The minimum of NPCs spawned. More will be added for each player, see gw_walkerperply for that.
 
 default	10
 
