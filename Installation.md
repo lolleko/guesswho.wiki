@@ -13,7 +13,7 @@ In order to run a server and customize models taunts etc. You will need to downl
 * Extract/move it to your addons folder e.g:
 `<ServerDirectory or SteamDirectory>/GarrysMod/garrysmod/addons/`
 
-* Delete the .gma! Do not keep both and the extracted folder.
+* Delete the .gma! Do not keep gma AND the extracted folder.
 
 * For some reason the navmeshes will not be mounted so you will need to copy them to your maps directory
 `addons/guess_who/maps/* -> GarrysMod/garrysmod/maps/`
