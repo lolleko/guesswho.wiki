@@ -21,11 +21,11 @@ The Amount of Rounds before a map change.
 default	8
 
 
-**gw_maxwalkers**
+**gw_basewalkeramount**
 
-The maximum amount of NPCs that spawn in a  round.
+The minimum of NPCs spawned.
 
-default	25
+default	10
 
 
 **gw_pregameduration**
