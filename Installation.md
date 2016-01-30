@@ -18,6 +18,6 @@ In order to run a server and customize models taunts etc. You will need to downl
 
 * The configuration file is located in `addons/guesswho/gamemodes/guesswho/gamemode/` and called `sh_config.lua`.
 
-**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of Garry's Mod or disable all add-ons that might modify the player animations. And read the [Quickfixes](http://steamcommunity.com/workshop/filedetails/discussion/480998235/458604254447682530/)!
+**NOTE:** In order to fix missing animations e.g no sitting animation for players, either use a clean install of Garry's Mod or disable all add-ons that might modify the player animations. Read more here: [Quickfixes](http://steamcommunity.com/workshop/filedetails/discussion/480998235/458604254447682530/)!
 
 Continue reading [Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)
