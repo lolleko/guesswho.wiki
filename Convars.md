@@ -122,6 +122,6 @@ default	1
 
 **gw_language**
 
-Your current language/country must be in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2 format.
+Your current language
 
 default auto
