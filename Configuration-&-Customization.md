@@ -9,14 +9,14 @@ In order to add the new model to the gamemode you will have to find out it’s p
 
 The path should look somewhat like this: `models/player/example/custommodel.mdl`
 
-After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.lua` Then open the file with your favourite text editor and search for the list/table `GM.Models`. Append your model path to that list, wrap it in quotation marks and separate multiple entries with a comma.
+After that head over to `addons/guess_who/gamemodes/guesswho/gamemode/sh_config.lua` Then open the file with your favorite text editor and search for the list/table `GM.Models`. Append your model path to that list, wrap it in quotation marks and separate multiple entries with a comma.
 
 If you want to you can also disable default models by adding `--` at the beginning of the line or by deleting the path of the model you want to remove completely.
 
 ```Lua
 GM.Models = {
     ...
-    --Citiziens
+    --Citizens
     "models/player/Group01/Male_08.mdl",
     "models/player/Group01/Female_03.mdl",
     --You can add your models to the table
@@ -35,7 +35,7 @@ You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor`
 
 `GM.TeamHidingColor = Color( red, green, blue )`
 
-## Custom NPC and palyer colors
+## Custom NPC and player colors
 
 You can edit the colors that are used for the NPC and player clothing by changing the list `GM.WalkerColors`. You can remove add or edit the colors.
 
@@ -43,6 +43,6 @@ You can edit the colors that are used for the NPC and player clothing by changin
 ### Custom Taunts
 
 To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
-The sound file currently needs to be in the mp3 format and should be lowercase only and without any spaces.
+The sound file currently needs to be in the MP3 format and should be lowercase only and without any spaces.
 
 Continue reading [Credits](https://github.com/lolleko/guesswho/wiki/Credits)
