@@ -6,107 +6,107 @@ Dota 2 content and materials are trademarks and copyrights of Valve or its licen
 Many thanks to all the translators <3
 **SteamIDs/URLs**
 
-/id/no_coffee/
-http://steamcommunity.com/id/cocosusu
-http://steamcommunity.com/id/arkostar/
-http://steamcommunity.com/profiles/76561198046044113/
-http://steamcommunity.com/id/bun00b/
-http://steamcommunity.com/id/iZaragan/
-http://steamcommunity.com/id/semaf3l1x/
-http://steamcommunity.com/profiles/76561198101436896/
-http://steamcommunity.com/id/Revalki/
-http://steamcommunity.com/id/the_bukkit
-nairnofpa
-http://steamcommunity.com/id/N0vAisr/
-http://steamcommunity.com/profiles/76561198034191706/
-https://steamcommunity.com/id/WolfSCH/
-http://steamcommunity.com/id/abcdefghijklmnopqrstuvwxyzlol/
-http://steamcommunity.com/id/ spider6516z
-http://steamcommunity.com/id/Vaeries/
-http://steamcommunity.com/profiles/76561198078402136/
-http://steamcommunity.com/id/JoytapGamer
-https://steamcommunity.com/id/0Bli0
-http://steamcommunity.com/id/tenyuhuang/
-http://steamcommunity.com/profiles/76561198055519468/
-http://steamcommunity.com/id/karljoonastrsm/
-http://steamcommunity.com/profiles/76561198087901203/
-http://steamcommunity.com/id/darkiox/
-http://steamcommunity.com/id/Sutalja
-http://steamcommunity.com/profiles/76561198063426608
-arcania1506
-simplejuanka
-http://steamcommunity.com/id/DremBonaarKrah/
-thedangerousbear
-https://steamcommunity.com/id/RamadesCZ
-https://steamcommunity.com/id/RamadesCZ
-https://steamcommunity.com/id/k4miru/
-http://steamcommunity.com/profiles/76561198114062841
-Influence
-kovazsola
-Distrium
-http://steamcommunity.com/id/lelios1/
-http://steamcommunity.com/id/apohy/
-http://steamcommunity.com/id/gussepe/
-http://steamcommunity.com/id/rmword48/
-http://steamcommunity.com/profiles/76561198046239061/
-http://steamcommunity.com/id/theyagich
-http://steamcommunity.com/id/muriloplat
-steamcommunity.com/id/xytoiid
-http://steamcommunity.com/profiles/76561198063103403/
-STEAM_0:0:86504908
-76561198075728365
-http://steamcommunity.com/profiles/76561197987688021/
-http://steamcommunity.com/id/oley1999/
-https://steamcommunity.com/id/TerseFlyer/
-evilclown98
-wrewrerwerew
-steamcommunity.com/id/milkmanfin
-http://steamcommunity.com/id/Spongebob_i_fantoro/
-dalmins
-http://steamcommunity.com/profiles/76561198067542958/home/
-http://steamcommunity.com/profiles/76561198157550075/
-http://steamcommunity.com/id/zaznight/
-http://steamcommunity.com/id/no_info/
-http://steamcommunity.com/profiles/76561198022050860/
-http://steamcommunity.com/id/Shadow_The_Hedgehog/
-http://steamcommunity.com/id/iLi3kTr4inzz/
-http://steamcommunity.com/id/AL24/
-http://steamcommunity.com/profiles/76561198207735521/
-http://steamcommunity.com/id/Lazy_profile/
-benjaminnn10
-benjaminnn10
-lazinism
-https://steamcommunity.com/profiles/76561198084912075/
-spencerhon
-http://steamcommunity.com/id/HappyBaconEngie
-http://steamcommunity.com/id/mightynerd/
-https://steamcommunity.com/sharedfiles/filedetails/?id=480998235
-http://steamcommunity.com/id/noidea_butt/
-http://steamcommunity.com/profiles/76561198173012279/
-URL
-http://steamcommunity.com/id/13fabio57/
-STEAM_0:0:48094606
-https://steamcommunity.com/id/Artbarte/
-http://steamcommunity.com/id/mrswatpl/
-mr_chaos12123
-http://steamcommunity.com/profiles/76561198067415869
-http://steamcommunity.com/id/crackerdead/
-http://steamcommunity.com/profiles/76561198051858637/
-http://steamcommunity.com/id/makingTROUBles
-http://steamcommunity.com/id/erdhknn3/
-steamcommunity.com/id/kassumi/
-http://steamcommunity.com/id/fancy_potato
-lancelotornot
-unknownpro28
-http://steamcommunity.com/id/mixkeky/
-http://steamcommunity.com/id/getskilledm8/
-https://steamcommunity.com/profiles/76561198142256848/
-http://steamcommunity.com/id/komparsa
-nohinn
-http://steamcommunity.com/id/KSDQ 
-http://steamcommunity.com/id/Jo_Katarak/
-http://steamcommunity.com/id/boxtf2/
-http://steamcommunity.com/profiles/76561198121080966/
-http://steamcommunity.com/profiles/76561198275132505/
-https://steamcommunity.com/id/linkedparadise/
-http://steamcommunity.com/profiles/76561198210106916/
+* /id/no_coffee/
+* http://steamcommunity.com/id/cocosusu
+* http://steamcommunity.com/id/arkostar/
+* http://steamcommunity.com/profiles/76561198046044113/
+* http://steamcommunity.com/id/bun00b/
+* http://steamcommunity.com/id/iZaragan/
+* http://steamcommunity.com/id/semaf3l1x/
+* http://steamcommunity.com/profiles/76561198101436896/
+* http://steamcommunity.com/id/Revalki/
+* http://steamcommunity.com/id/the_bukkit
+* nairnofpa
+* http://steamcommunity.com/id/N0vAisr/
+* http://steamcommunity.com/profiles/76561198034191706/
+* https://steamcommunity.com/id/WolfSCH/
+* http://steamcommunity.com/id/abcdefghijklmnopqrstuvwxyzlol/
+* http://steamcommunity.com/id/ spider6516z
+* http://steamcommunity.com/id/Vaeries/
+* http://steamcommunity.com/profiles/76561198078402136/
+* http://steamcommunity.com/id/JoytapGamer
+* https://steamcommunity.com/id/0Bli0
+* http://steamcommunity.com/id/tenyuhuang/
+* http://steamcommunity.com/profiles/76561198055519468/
+* http://steamcommunity.com/id/karljoonastrsm/
+* http://steamcommunity.com/profiles/76561198087901203/
+* http://steamcommunity.com/id/darkiox/
+* http://steamcommunity.com/id/Sutalja
+* http://steamcommunity.com/profiles/76561198063426608
+* arcania1506
+* simplejuanka
+* http://steamcommunity.com/id/DremBonaarKrah/
+* thedangerousbear
+* https://steamcommunity.com/id/RamadesCZ
+* https://steamcommunity.com/id/RamadesCZ
+* https://steamcommunity.com/id/k4miru/
+* http://steamcommunity.com/profiles/76561198114062841
+* Influence
+* kovazsola
+* Distrium
+* http://steamcommunity.com/id/lelios1/
+* http://steamcommunity.com/id/apohy/
+* http://steamcommunity.com/id/gussepe/
+* http://steamcommunity.com/id/rmword48/
+* http://steamcommunity.com/profiles/76561198046239061/
+* http://steamcommunity.com/id/theyagich
+* http://steamcommunity.com/id/muriloplat
+* steamcommunity.com/id/xytoiid
+* http://steamcommunity.com/profiles/76561198063103403/
+* STEAM_0:0:86504908
+* 76561198075728365
+* http://steamcommunity.com/profiles/76561197987688021/
+* http://steamcommunity.com/id/oley1999/
+* https://steamcommunity.com/id/TerseFlyer/
+* evilclown98
+* wrewrerwerew
+* steamcommunity.com/id/milkmanfin
+* http://steamcommunity.com/id/Spongebob_i_fantoro/
+* dalmins
+* http://steamcommunity.com/profiles/76561198067542958/home/
+* http://steamcommunity.com/profiles/76561198157550075/
+* http://steamcommunity.com/id/zaznight/
+* http://steamcommunity.com/id/no_info/
+* http://steamcommunity.com/profiles/76561198022050860/
+* http://steamcommunity.com/id/Shadow_The_Hedgehog/
+* http://steamcommunity.com/id/iLi3kTr4inzz/
+* http://steamcommunity.com/id/AL24/
+* http://steamcommunity.com/profiles/76561198207735521/
+* http://steamcommunity.com/id/Lazy_profile/
+* benjaminnn10
+* benjaminnn10
+* lazinism
+* https://steamcommunity.com/profiles/76561198084912075/
+* spencerhon
+* http://steamcommunity.com/id/HappyBaconEngie
+* http://steamcommunity.com/id/mightynerd/
+* https://steamcommunity.com/sharedfiles/filedetails/?id=480998235
+* http://steamcommunity.com/id/noidea_butt/
+* http://steamcommunity.com/profiles/76561198173012279/
+* URL
+* http://steamcommunity.com/id/13fabio57/
+* STEAM_0:0:48094606
+* https://steamcommunity.com/id/Artbarte/
+* http://steamcommunity.com/id/mrswatpl/
+* mr_chaos12123
+* http://steamcommunity.com/profiles/76561198067415869
+* http://steamcommunity.com/id/crackerdead/
+* http://steamcommunity.com/profiles/76561198051858637/
+* http://steamcommunity.com/id/makingTROUBles
+* http://steamcommunity.com/id/erdhknn3/
+* steamcommunity.com/id/kassumi/
+* http://steamcommunity.com/id/fancy_potato
+* lancelotornot
+* unknownpro28
+* http://steamcommunity.com/id/mixkeky/
+* http://steamcommunity.com/id/getskilledm8/
+* https://steamcommunity.com/profiles/76561198142256848/
+* http://steamcommunity.com/id/komparsa
+* nohinn
+* http://steamcommunity.com/id/KSDQ 
+* http://steamcommunity.com/id/Jo_Katarak/
+* http://steamcommunity.com/id/boxtf2/
+* http://steamcommunity.com/profiles/76561198121080966/
+* http://steamcommunity.com/profiles/76561198275132505/
+* https://steamcommunity.com/id/linkedparadise/
+* http://steamcommunity.com/profiles/76561198210106916/
