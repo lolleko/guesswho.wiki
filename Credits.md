@@ -3,8 +3,7 @@ The sounds are taken from the free-2-play game DotA 2. I hope using them fits in
 
 Dota 2 content and materials are trademarks and copyrights of Valve or its licencors. All rights reserved. I am not affiliated with Valve Corporation..
 
-Many thanks to all the translators <3
-**SteamIDs/URLs**
+Many thanks to all the translators:
 
 * /id/no_coffee/
 * http://steamcommunity.com/id/cocosusu
