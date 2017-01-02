@@ -112,6 +112,48 @@ Wether seekers should have NPC models or not.
 default 0
 
 
+**gw_changemodel_hiding**
+
+Wether hiding can change their model or not.
+
+default 1
+
+
+**gw_target_finder_enabled**
+
+Wether the target finder is enabled or not.
+
+default 0
+
+
+**gw_target_finder_threshold**
+
+The distance before the target finder will display nearby
+
+default	700
+
+
+**gw_touches_enabled**
+
+Wether touching for weapons is enabled
+
+default	1
+
+
+**gw_touches_required**
+
+The amount of seeker touches that are required for a hider to receive a new weapon.
+
+default 3
+
+**gw_propfreeze_enabled**
+
+Shoud props freeze or not.
+
+default 0
+
+
+
 ### Convars Clientside
 
 **gw_hud_showhead**
