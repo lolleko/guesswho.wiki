@@ -1,7 +1,7 @@
 ### Custom Models (version 2.0 and higher)
 
 Press F1 and use the gui to edit your config. (Only works if you are a server admin)
-YOu can alsoaedit the config by editing `garrysmod/data/guesswho/config.txt`
+You can also edit the config by editing `garrysmod/data/guesswho/config.txt`
 
 ### Custom Team Colors
 
