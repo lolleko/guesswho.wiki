@@ -1,4 +1,25 @@
-### Custom Models
+### Custom Models (version 2.0 and higher)
+
+Press F1 and use the gui to edit your config. (Only works if you are a server admin)
+YOu can alsoaedit the config by editing `garrysmod/data/guesswho/config.txt`
+
+## Custom Team Colors
+
+You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor` & `GM.TeamHidingColor`. This will affect various elements of the HUD and the scoreboard.
+
+`GM.TeamHidingColor = Color( red, green, blue )`
+
+## Custom NPC and player colors
+
+You can edit the colors that are used for the NPC and player clothing by changing the list `GM.WalkerColors`. You can remove add or edit the colors.
+
+
+### Custom Taunts
+
+To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
+The sound file currently needs to be in the MP3 format and should be lowercase only and without any spaces.
+
+### Custom Models (versions before 2.0)
 
 You can add custom NPC-/Playermodels to the gamemode.
 It is important that you only use regular playermodels, NPC models will **NOT** work!
@@ -28,21 +49,5 @@ GM.Models = {
 
 
 Load up the gamemode and see if your model is spawning.
-
-## Custom Team Colors
-
-You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor` & `GM.TeamHidingColor`. This will affect various elements of the HUD and the scoreboard.
-
-`GM.TeamHidingColor = Color( red, green, blue )`
-
-## Custom NPC and player colors
-
-You can edit the colors that are used for the NPC and player clothing by changing the list `GM.WalkerColors`. You can remove add or edit the colors.
-
-
-### Custom Taunts
-
-To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
-The sound file currently needs to be in the MP3 format and should be lowercase only and without any spaces.
 
 Continue reading [Credits](https://github.com/lolleko/guesswho/wiki/Credits)
