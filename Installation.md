@@ -4,6 +4,12 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 
 ### Listen Server & Dedicated Server
 
+### 2.0 and higher
+
+Use the steam workshop.
+
+### 1.X
+
 If you just want a server without any configuration just start a server via the Main Menu!
 
 In order to run a server and customize models taunts etc. You will need to download the source. Follow these steps below:
