@@ -3,17 +3,6 @@
 Press F1 and use the gui to edit your config. (Only works if you are a server admin)
 You can also edit the config by editing `garrysmod/data/guesswho/config.txt`
 
-### Custom Team Colors
-
-You can edit the team colors by changing the RGB values of `GM.TeamSeekingColor` & `GM.TeamHidingColor`. This will affect various elements of the HUD and the scoreboard.
-
-`GM.TeamHidingColor = Color( red, green, blue )`
-
-### Custom NPC and player colors
-
-You can edit the colors that are used for the NPC and player clothing by changing the list `GM.WalkerColors`. You can remove add or edit the colors.
-
-
 ### Custom Taunts
 
 To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
