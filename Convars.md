@@ -146,12 +146,54 @@ The amount of seeker touches that are required for a hider to receive a new weap
 
 default 3
 
+
 **gw_propfreeze_enabled**
 
 Shoud props freeze or not.
 
 default 0
 
+
+**gw_easter_egg_hunt_enabled**
+
+Should easter eggs be spawned or not.
+
+default 0
+
+
+**gw_hiding_walk_speed**
+
+Hiding Walk Speed
+
+default	100
+
+
+**gw_hiding_run_speed**
+
+Hiding Run Speed
+
+default	200
+
+
+**gw_seeker_walk_speed**
+
+Seeker Walk Speed
+
+default 100
+
+
+**gw_seeker_run_speed**
+
+Seeker Run Speed
+
+default 200
+
+
+**gw_double_jump_enabled**
+
+Wether Double Jumps are enabled or not
+
+default 0
 
 
 ### Convars Clientside
