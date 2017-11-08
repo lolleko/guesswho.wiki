@@ -8,6 +8,10 @@ You can also edit the config by editing `garrysmod/data/guesswho/config.txt`
 To add a custom taunt sound just copy your sound file into `addons/guess_who/sound/gwtaunts/`.
 The sound file currently needs to be in the MP3 format and should be lowercase only and without any spaces.
 
+
+
+
+
 ## WARNING THE FOLLOWING PART IS FOR OLDER VERSIONS ONLY
 
 ### Custom Models (versions before 2.0)
