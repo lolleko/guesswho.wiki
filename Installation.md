@@ -8,6 +8,10 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 
 Use the steam workshop.
 
+
+***
+
+
 ### 1.X
 
 If you just want a server without any configuration just start a server via the Main Menu!
