@@ -3,7 +3,7 @@
 
 Since you are here, you are probably interested in configuring and customizing the gamemode. Browse the following pages to find out what you can do and how to accomplish it.
 
-###Table of Contents:##
+### Table of Contents:
 
 **[1. Installation](https://github.com/lolleko/guesswho/wiki/installation)**
 
@@ -11,7 +11,7 @@ Since you are here, you are probably interested in configuring and customizing t
 
 **[3. Credits](https://github.com/lolleko/guesswho/wiki/Credits)**
 
-###Additional information
+### Additional information
 
 * [List of Convars](https://github.com/lolleko/guesswho/wiki/Convars)
 * [List of Commands](https://github.com/lolleko/guesswho/wiki/Commands)
