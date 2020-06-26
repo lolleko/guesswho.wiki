@@ -6,7 +6,7 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 
 ### 2.0 and higher
 
-**Use the steam workshop.** !!!
+**Use the steam workshop just add the game mode to your host workshop collection!**
 
 Continue reading [Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)
 
