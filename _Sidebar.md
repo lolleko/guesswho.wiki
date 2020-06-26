@@ -8,6 +8,4 @@
 
 [List of Convars](https://github.com/lolleko/guesswho/wiki/Convars)
 
-[List of Commands](https://github.com/lolleko/guesswho/wiki/Commands)
-
 [Gamemode Hooks](https://github.com/lolleko/guesswho/wiki/Hooks)
