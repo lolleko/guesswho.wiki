@@ -11,6 +11,11 @@ If you are just interested in playing the gamemode, I suggest you subscribe to t
 Continue reading [Customization](https://github.com/lolleko/guesswho/wiki/Configuration-&-Customization)
 
 
+***
+
+***
+
+
 ### 1.X
 
 If you just want a server without any configuration just start a server via the Main Menu!
