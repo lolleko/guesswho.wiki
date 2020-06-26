@@ -1,10 +1,10 @@
-# Client
+## Client
 
 If you are just interested in playing the gamemode, I suggest you subscribe to the add-on on the [Steam Workshop page](http://steamcommunity.com/sharedfiles/filedetails/?id=480998235) or search for servers in the in-game server browser.
 
-# Listen Server & Dedicated Server
+## Listen Server & Dedicated Server
 
-## 2.0 and higher
+### 2.0 and higher
 
 **Use the steam workshop.** !!!
 
