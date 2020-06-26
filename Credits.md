@@ -5,7 +5,7 @@ Dota 2 content and materials are trademarks and copyrights of Valve or its licen
 
 **Many thanks to all the translators:**
 
-* /id/no_coffee/
+* http://steamcommunity.com/id/no_coffee/
 * http://steamcommunity.com/id/cocosusu
 * http://steamcommunity.com/id/arkostar/
 * http://steamcommunity.com/profiles/76561198046044113/
@@ -82,7 +82,6 @@ Dota 2 content and materials are trademarks and copyrights of Valve or its licen
 * https://steamcommunity.com/sharedfiles/filedetails/?id=480998235
 * http://steamcommunity.com/id/noidea_butt/
 * http://steamcommunity.com/profiles/76561198173012279/
-* URL
 * http://steamcommunity.com/id/13fabio57/
 * STEAM_0:0:48094606
 * https://steamcommunity.com/id/Artbarte/
